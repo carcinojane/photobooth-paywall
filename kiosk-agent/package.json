@@ -1,0 +1,15 @@
+{
+  "name": "photobooth-kiosk-agent",
+  "version": "0.1.0",
+  "description": "Local agent for photobooth kiosk and dslrBooth API",
+  "main": "src/agent.js",
+  "scripts": {
+    "start": "node src/agent.js",
+    "dev": "node src/agent.js"
+  },
+  "dependencies": {
+    "axios": "^1.9.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2"
+  }
+}
